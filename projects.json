@@ -94,6 +94,13 @@
       "description": "Shows which program is using a port on Windows, and closes it after asking."
     },
     {
+      "name": "bshrink",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/gonzalogjuka/bshrink",
+      "description": "Makes a folder of JPEG photos take less space on Windows, without touching the originals."
+    },
+    {
       "name": "btree",
       "category": "Programs",
       "subcategory": "Command Line",
