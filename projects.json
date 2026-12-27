@@ -23,6 +23,13 @@
       "description": "A disk usage analyzer with an interactive streaming TUI and scriptable modes, including JSON and ncdu export, with totals that match du to the byte."
     },
     {
+      "name": "bdupes",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/gonzalogjuka/bdupes",
+      "description": "Finds files with the same content on Windows, without changing or deleting anything."
+    },
+    {
       "name": "bfd",
       "category": "Programs",
       "subcategory": "Command Line",
@@ -73,11 +80,25 @@
       "description": "A sandboxed Bash shell with an in-memory filesystem, for running scripts without touching the host. Try it at ilyasakin.dev/bloodkit."
     },
     {
+      "name": "bport",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/gonzalogjuka/bport",
+      "description": "Shows which program is using a port on Windows, and closes it after asking."
+    },
+    {
       "name": "btree",
       "category": "Programs",
       "subcategory": "Command Line",
       "url": "https://github.com/ishaan-jindal/btree",
       "description": "A rewrite of GNU tree that prints directory trees with tree's flags, sorting and colours."
+    },
+    {
+      "name": "bwho",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/gonzalogjuka/bwho",
+      "description": "Shows which program is using a file or folder on Windows, and closes it after asking."
     },
     {
       "name": "ccsync",
